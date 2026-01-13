@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://livepokercanada.com/sitemap.xml
